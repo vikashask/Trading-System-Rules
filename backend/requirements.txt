@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+sqlalchemy==2.0.35
+pydantic==2.9.0
+yfinance==0.2.43
+apscheduler==3.10.4
+python-socketio==5.11.0
+aiohttp==3.10.0
+requests>=2.31.0
